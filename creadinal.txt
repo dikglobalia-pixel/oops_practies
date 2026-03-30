@@ -1,0 +1,4 @@
+origin  https://github.com/dikglobalia-pixel/oops_practies.git (fetch)
+origin  https://github.com/dikglobalia-pixel/oops_practies.git (push)\
+
+token
